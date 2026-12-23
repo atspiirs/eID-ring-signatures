@@ -1,0 +1,1 @@
+// The RingSign(R,m,s,σ) algorithm
